@@ -9,15 +9,6 @@
     "avg_buy_perf_pct": 11.84
   },
   {
-    "member": "Scott Scott Franklin",
-    "member_slug": "scott-scott-franklin",
-    "chamber": "house",
-    "state": "FL18",
-    "trades": 9,
-    "buys": 6,
-    "avg_buy_perf_pct": 9.9
-  },
-  {
     "member": "Lloyd Doggett",
     "member_slug": "lloyd-doggett",
     "chamber": "house",
@@ -43,15 +34,6 @@
     "trades": 4,
     "buys": 2,
     "avg_buy_perf_pct": 4.25
-  },
-  {
-    "member": "Michael T. McCaul",
-    "member_slug": "michael-t-mccaul",
-    "chamber": "house",
-    "state": "TX10",
-    "trades": 36,
-    "buys": 13,
-    "avg_buy_perf_pct": 3.8
   },
   {
     "member": "RICHARD  BLUMENTHAL",
@@ -153,13 +135,13 @@
     "avg_buy_perf_pct": -8.29
   },
   {
-    "member": "April McClain Delaney",
-    "member_slug": "april-mcclain-delaney",
+    "member": "Harriet Hageman",
+    "member_slug": "harriet-hageman",
     "chamber": "house",
-    "state": "MD06",
-    "trades": 65,
-    "buys": 17,
-    "avg_buy_perf_pct": -10.75
+    "state": "WY00",
+    "trades": 27,
+    "buys": 5,
+    "avg_buy_perf_pct": -12.28
   },
   {
     "member": "Thomas H. Kean Jr",
