@@ -2889,5 +2889,89 @@
         "value_usd": 112.6555843363305
       }
     ]
+  },
+  {
+    "ts": "2026-11-30T22:30:25+00:00",
+    "total_cost_usd": 713.8,
+    "total_value_usd": 677.29,
+    "positions": [
+      {
+        "symbol": "DDOG",
+        "shares": 0.31785838250607423,
+        "cost_usd": 54.945,
+        "price_usd": 170.8300018310547,
+        "value_usd": 54.29974806552874
+      },
+      {
+        "symbol": "GOOG",
+        "shares": 0.39585734870317,
+        "cost_usd": 109.89,
+        "price_usd": 291.3949890136719,
+        "value_usd": 115.35084777634151
+      },
+      {
+        "symbol": "FOXA",
+        "shares": 0.8242574257425743,
+        "cost_usd": 54.945,
+        "price_usd": 66.80999755859375,
+        "value_usd": 55.06863660151416
+      },
+      {
+        "symbol": "CMCSA",
+        "shares": 2.170881074674042,
+        "cost_usd": 54.945,
+        "price_usd": 25.600000381469727,
+        "value_usd": 55.57455633978089
+      },
+      {
+        "symbol": "ARE",
+        "shares": 1.2964841906559696,
+        "cost_usd": 54.945,
+        "price_usd": 43.060001373291016,
+        "value_usd": 55.826611030096146
+      },
+      {
+        "symbol": "SONY",
+        "shares": 2.059407796101949,
+        "cost_usd": 54.945,
+        "price_usd": 27.815000534057617,
+        "value_usd": 57.28242894841813
+      },
+      {
+        "symbol": "EL",
+        "shares": 0.5256888633754305,
+        "cost_usd": 54.945,
+        "price_usd": 114.93000030517578,
+        "value_usd": 60.41742122816574
+      },
+      {
+        "symbol": "META",
+        "shares": 0.08878278152115954,
+        "cost_usd": 54.945,
+        "price_usd": 632.5399780273438,
+        "value_usd": 56.158658672600716
+      },
+      {
+        "symbol": "MRAAF",
+        "shares": 1.7920743639921721,
+        "cost_usd": 54.945,
+        "price_usd": null,
+        "value_usd": null
+      },
+      {
+        "symbol": "MSFT",
+        "shares": 0.1102950030102348,
+        "cost_usd": 54.96,
+        "price_usd": 486.1099853515625,
+        "value_usd": 53.61550229765578
+      },
+      {
+        "symbol": "IBKR",
+        "shares": 1.4385849552866914,
+        "cost_usd": 109.39000000000001,
+        "price_usd": 79.02999877929688,
+        "value_usd": 113.69136726022207
+      }
+    ]
   }
 ]
