@@ -167,5 +167,70 @@
     "shares": 0.7192924776433457,
     "cost_eur": 50.0,
     "cost_usd": 54.69500000000001
+  },
+  {
+    "member": "Harriet Hageman",
+    "member_slug": "harriet-hageman",
+    "chamber": "house",
+    "symbol": "NOW",
+    "buy_date": "2026-12-01",
+    "disclosed_transaction_date": "2026-10-20",
+    "disclosure_date": "2026-11-23",
+    "buy_price_usd": 90.68,
+    "shares": 0.6006837229819144,
+    "cost_eur": 50.0,
+    "cost_usd": 54.47
+  },
+  {
+    "member": "Harriet Hageman",
+    "member_slug": "harriet-hageman",
+    "chamber": "house",
+    "symbol": "TXN",
+    "buy_date": "2026-12-01",
+    "disclosed_transaction_date": "2026-10-14",
+    "disclosure_date": "2026-11-23",
+    "buy_price_usd": 284.44,
+    "shares": 0.19149908592321754,
+    "cost_eur": 50.0,
+    "cost_usd": 54.47
+  },
+  {
+    "member": "Harriet Hageman",
+    "member_slug": "harriet-hageman",
+    "chamber": "house",
+    "symbol": "MRVL",
+    "buy_date": "2026-12-01",
+    "disclosed_transaction_date": "2026-09-16",
+    "disclosure_date": "2026-11-23",
+    "buy_price_usd": 144.93,
+    "shares": 0.37583661077761676,
+    "cost_eur": 50.0,
+    "cost_usd": 54.47
+  },
+  {
+    "member": "Harriet Hageman",
+    "member_slug": "harriet-hageman",
+    "chamber": "house",
+    "symbol": "ISRG",
+    "buy_date": "2026-12-01",
+    "disclosed_transaction_date": "2026-09-16",
+    "disclosure_date": "2026-11-23",
+    "buy_price_usd": 428.83,
+    "shares": 0.12702003124781383,
+    "cost_eur": 50.0,
+    "cost_usd": 54.47
+  },
+  {
+    "member": "Harriet Hageman",
+    "member_slug": "harriet-hageman",
+    "chamber": "house",
+    "symbol": "ABT",
+    "buy_date": "2026-12-01",
+    "disclosed_transaction_date": "2026-09-08",
+    "disclosure_date": "2026-11-23",
+    "buy_price_usd": 106.23,
+    "shares": 0.5127553421820578,
+    "cost_eur": 50.0,
+    "cost_usd": 54.47
   }
 ]
