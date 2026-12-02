@@ -232,5 +232,18 @@
     "shares": 0.5127553421820578,
     "cost_eur": 50.0,
     "cost_usd": 54.47
+  },
+  {
+    "member": "David J. Taylor",
+    "member_slug": "david-j-taylor",
+    "chamber": "house",
+    "symbol": "LRCX",
+    "buy_date": "2026-12-02",
+    "disclosed_transaction_date": "2026-11-24",
+    "disclosure_date": "2026-11-29",
+    "buy_price_usd": 207.14,
+    "shares": 0.2632760451868302,
+    "cost_eur": 50.0,
+    "cost_usd": 54.535
   }
 ]
