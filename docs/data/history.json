@@ -3848,5 +3848,131 @@
         "value_usd": 51.70873133353749
       }
     ]
+  },
+  {
+    "ts": "2026-12-05T17:57:10+00:00",
+    "total_cost_usd": 1040.69,
+    "total_value_usd": 927.36,
+    "positions": [
+      {
+        "symbol": "DDOG",
+        "shares": 0.31785838250607423,
+        "cost_usd": 54.945,
+        "price_usd": 186.50999450683594,
+        "value_usd": 59.28376517515966
+      },
+      {
+        "symbol": "GOOG",
+        "shares": 0.39585734870317,
+        "cost_usd": 109.89,
+        "price_usd": 281.6000061035156,
+        "value_usd": 111.47343181093419
+      },
+      {
+        "symbol": "FOXA",
+        "shares": 0.8242574257425743,
+        "cost_usd": 54.945,
+        "price_usd": 68.37999725341797,
+        "value_usd": 56.362720508386595
+      },
+      {
+        "symbol": "CMCSA",
+        "shares": 2.170881074674042,
+        "cost_usd": 54.945,
+        "price_usd": 24.45599937438965,
+        "value_usd": 53.0910662041027
+      },
+      {
+        "symbol": "ARE",
+        "shares": 1.2964841906559696,
+        "cost_usd": 54.945,
+        "price_usd": 39.619998931884766,
+        "value_usd": 51.366702248995004
+      },
+      {
+        "symbol": "SONY",
+        "shares": 2.059407796101949,
+        "cost_usd": 54.945,
+        "price_usd": 26.270000457763672,
+        "value_usd": 54.10064374632027
+      },
+      {
+        "symbol": "EL",
+        "shares": 0.5256888633754305,
+        "cost_usd": 54.945,
+        "price_usd": 114.04000091552734,
+        "value_usd": 59.94955846061663
+      },
+      {
+        "symbol": "META",
+        "shares": 0.08878278152115954,
+        "cost_usd": 54.945,
+        "price_usd": 625.6199951171875,
+        "value_usd": 55.54428334175815
+      },
+      {
+        "symbol": "MRAAF",
+        "shares": 1.7920743639921721,
+        "cost_usd": 54.945,
+        "price_usd": null,
+        "value_usd": null
+      },
+      {
+        "symbol": "MSFT",
+        "shares": 0.1102950030102348,
+        "cost_usd": 54.96,
+        "price_usd": 450.0199890136719,
+        "value_usd": 49.63495604292877
+      },
+      {
+        "symbol": "IBKR",
+        "shares": 1.4385849552866914,
+        "cost_usd": 109.39000000000001,
+        "price_usd": 75.02999877929688,
+        "value_usd": 107.93702743907531
+      },
+      {
+        "symbol": "NOW",
+        "shares": 0.6006837229819144,
+        "cost_usd": 54.47,
+        "price_usd": 84.45999908447266,
+        "value_usd": 50.73374669311012
+      },
+      {
+        "symbol": "TXN",
+        "shares": 0.19149908592321754,
+        "cost_usd": 54.47,
+        "price_usd": 282.0899963378906,
+        "value_usd": 54.01997644678984
+      },
+      {
+        "symbol": "MRVL",
+        "shares": 0.37583661077761676,
+        "cost_usd": 54.47,
+        "price_usd": 151.83999633789062,
+        "value_usd": 57.06702960411855
+      },
+      {
+        "symbol": "ISRG",
+        "shares": 0.12702003124781383,
+        "cost_usd": 54.47,
+        "price_usd": 421.760009765625,
+        "value_usd": 53.571969619507954
+      },
+      {
+        "symbol": "ABT",
+        "shares": 0.5127553421820578,
+        "cost_usd": 54.47,
+        "price_usd": 103.80000305175781,
+        "value_usd": 53.22400608330272
+      },
+      {
+        "symbol": "LRCX",
+        "shares": 0.2632760451868302,
+        "cost_usd": 54.535,
+        "price_usd": null,
+        "value_usd": null
+      }
+    ]
   }
 ]
