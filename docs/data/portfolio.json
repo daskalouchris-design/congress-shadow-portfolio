@@ -284,5 +284,18 @@
     "shares": 0.3908590866324094,
     "cost_eur": 50.0,
     "cost_usd": 54.005
+  },
+  {
+    "member": "Lloyd Doggett",
+    "member_slug": "lloyd-doggett",
+    "chamber": "house",
+    "symbol": "PG",
+    "buy_date": "2026-12-08",
+    "disclosed_transaction_date": "2026-11-16",
+    "disclosure_date": "2026-12-04",
+    "buy_price_usd": 176.77,
+    "shares": 0.3073202466481869,
+    "cost_eur": 50.0,
+    "cost_usd": 54.325
   }
 ]
