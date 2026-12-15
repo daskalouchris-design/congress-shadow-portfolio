@@ -117,6 +117,15 @@
     "avg_buy_perf_pct": -2.82
   },
   {
+    "member": "Carol Devine Miller",
+    "member_slug": "carol-devine-miller",
+    "chamber": "house",
+    "state": "WV01",
+    "trades": 4,
+    "buys": 1,
+    "avg_buy_perf_pct": -3.22
+  },
+  {
     "member": "Cleo Fields",
     "member_slug": "cleo-fields",
     "chamber": "house",
@@ -169,6 +178,15 @@
     "trades": 6,
     "buys": 2,
     "avg_buy_perf_pct": -16.35
+  },
+  {
+    "member": "Rand Paul",
+    "member_slug": "rand-paul",
+    "chamber": "senate",
+    "state": "KY",
+    "trades": 3,
+    "buys": 3,
+    "avg_buy_perf_pct": -30.02
   },
   {
     "member": "John J Mr McGuire III",
