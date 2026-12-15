@@ -2403,5 +2403,57 @@
     "shares": 0.492579699523635,
     "cost_eur": 50.0,
     "cost_usd": 53.769999999999996
+  },
+  {
+    "member": "Rand Paul",
+    "member_slug": "rand-paul",
+    "chamber": "senate",
+    "symbol": "NVDA",
+    "buy_date": "2026-12-15",
+    "disclosed_transaction_date": "2026-11-09",
+    "disclosure_date": "2026-11-25",
+    "buy_price_usd": 123.62,
+    "shares": 0.4349619802620935,
+    "cost_eur": 50.0,
+    "cost_usd": 53.769999999999996
+  },
+  {
+    "member": "Rand Paul",
+    "member_slug": "rand-paul",
+    "chamber": "senate",
+    "symbol": "NVDA",
+    "buy_date": "2026-12-15",
+    "disclosed_transaction_date": "2026-11-07",
+    "disclosure_date": "2026-11-25",
+    "buy_price_usd": 123.62,
+    "shares": 0.4349619802620935,
+    "cost_eur": 50.0,
+    "cost_usd": 53.769999999999996
+  },
+  {
+    "member": "Rand Paul",
+    "member_slug": "rand-paul",
+    "chamber": "senate",
+    "symbol": "NVDA",
+    "buy_date": "2026-12-15",
+    "disclosed_transaction_date": "2026-11-05",
+    "disclosure_date": "2026-11-25",
+    "buy_price_usd": 123.62,
+    "shares": 0.4349619802620935,
+    "cost_eur": 50.0,
+    "cost_usd": 53.769999999999996
+  },
+  {
+    "member": "Carol Devine Miller",
+    "member_slug": "carol-devine-miller",
+    "chamber": "house",
+    "symbol": "SPGI",
+    "buy_date": "2026-12-15",
+    "disclosed_transaction_date": "2026-11-02",
+    "disclosure_date": "2026-12-07",
+    "buy_price_usd": 446.66,
+    "shares": 0.12038239376707113,
+    "cost_eur": 50.0,
+    "cost_usd": 53.769999999999996
   }
 ]
