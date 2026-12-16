@@ -2455,5 +2455,18 @@
     "shares": 0.12038239376707113,
     "cost_eur": 50.0,
     "cost_usd": 53.769999999999996
+  },
+  {
+    "member": "Rohit Khanna",
+    "member_slug": "rohit-khanna",
+    "chamber": "house",
+    "symbol": "SPG",
+    "buy_date": "2026-12-16",
+    "disclosed_transaction_date": "2026-11-09",
+    "disclosure_date": "2026-12-10",
+    "buy_price_usd": 221.66,
+    "shares": 0.2421050257150591,
+    "cost_eur": 50.0,
+    "cost_usd": 53.665
   }
 ]
