@@ -2936,5 +2936,44 @@
     "shares": 0.05280658306282129,
     "cost_eur": 50.0,
     "cost_usd": 53.52
+  },
+  {
+    "member": "Thomas H. Kean Jr",
+    "member_slug": "thomas-h-kean-jr",
+    "chamber": "house",
+    "symbol": "AKAM",
+    "buy_date": "2026-12-19",
+    "disclosed_transaction_date": "2026-11-25",
+    "disclosure_date": "2026-12-17",
+    "buy_price_usd": 119.17,
+    "shares": 0.4491063187043719,
+    "cost_eur": 50.0,
+    "cost_usd": 53.52
+  },
+  {
+    "member": "Thomas H. Kean Jr",
+    "member_slug": "thomas-h-kean-jr",
+    "chamber": "house",
+    "symbol": "TLN",
+    "buy_date": "2026-12-19",
+    "disclosed_transaction_date": "2026-11-10",
+    "disclosure_date": "2026-12-17",
+    "buy_price_usd": 409.15,
+    "shares": 0.13080777221068068,
+    "cost_eur": 50.0,
+    "cost_usd": 53.52
+  },
+  {
+    "member": "Thomas H. Kean Jr",
+    "member_slug": "thomas-h-kean-jr",
+    "chamber": "house",
+    "symbol": "MTZ",
+    "buy_date": "2026-12-19",
+    "disclosed_transaction_date": "2026-11-03",
+    "disclosure_date": "2026-12-17",
+    "buy_price_usd": 185.43,
+    "shares": 0.2886264358518039,
+    "cost_eur": 50.0,
+    "cost_usd": 53.52
   }
 ]
