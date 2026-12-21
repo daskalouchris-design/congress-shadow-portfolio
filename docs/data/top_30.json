@@ -9,15 +9,6 @@
     "avg_buy_perf_pct": 11.84
   },
   {
-    "member": "Lloyd Doggett",
-    "member_slug": "lloyd-doggett",
-    "chamber": "house",
-    "state": "TX37",
-    "trades": 4,
-    "buys": 4,
-    "avg_buy_perf_pct": 8.35
-  },
-  {
     "member": "Kevin Hern",
     "member_slug": "kevin-hern",
     "chamber": "house",
@@ -90,6 +81,15 @@
     "avg_buy_perf_pct": -0.26
   },
   {
+    "member": "Charles J. \"Chuck\" Fleischmann",
+    "member_slug": "charles-j-chuck-fleischmann",
+    "chamber": "house",
+    "state": "TN03",
+    "trades": 7,
+    "buys": 2,
+    "avg_buy_perf_pct": -1.38
+  },
+  {
     "member": "Lisa McClain",
     "member_slug": "lisa-mcclain",
     "chamber": "house",
@@ -160,15 +160,6 @@
     "trades": 6,
     "buys": 2,
     "avg_buy_perf_pct": -12.85
-  },
-  {
-    "member": "Richard W. Allen",
-    "member_slug": "richard-w-allen",
-    "chamber": "house",
-    "state": "GA12",
-    "trades": 4,
-    "buys": 2,
-    "avg_buy_perf_pct": -13.49
   },
   {
     "member": "Byron Donalds",
