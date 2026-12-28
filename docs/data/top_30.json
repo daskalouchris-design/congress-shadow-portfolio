@@ -1,5 +1,14 @@
 [
   {
+    "member": "Jared Moskowitz",
+    "member_slug": "jared-moskowitz",
+    "chamber": "house",
+    "state": "FL23",
+    "trades": 31,
+    "buys": 20,
+    "avg_buy_perf_pct": 18.62
+  },
+  {
     "member": "Tony Wied",
     "member_slug": "tony-wied",
     "chamber": "house",
@@ -18,6 +27,15 @@
     "avg_buy_perf_pct": 6.82
   },
   {
+    "member": "Dan Newhouse",
+    "member_slug": "dan-newhouse",
+    "chamber": "house",
+    "state": "WA04",
+    "trades": 25,
+    "buys": 18,
+    "avg_buy_perf_pct": 6.78
+  },
+  {
     "member": "Rick Larsen",
     "member_slug": "rick-larsen",
     "chamber": "house",
@@ -25,15 +43,6 @@
     "trades": 4,
     "buys": 2,
     "avg_buy_perf_pct": 4.25
-  },
-  {
-    "member": "RICHARD  BLUMENTHAL",
-    "member_slug": "richard-blumenthal",
-    "chamber": "senate",
-    "state": "CT",
-    "trades": 14,
-    "buys": 1,
-    "avg_buy_perf_pct": 2.98
   },
   {
     "member": "Jonathan Jackson",
