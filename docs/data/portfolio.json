@@ -3794,5 +3794,18 @@
     "shares": 0.06811657075778649,
     "cost_eur": 50.0,
     "cost_usd": 53.385000000000005
+  },
+  {
+    "member": "David J. Taylor",
+    "member_slug": "david-j-taylor",
+    "chamber": "house",
+    "symbol": "MPC",
+    "buy_date": "2026-12-31",
+    "disclosed_transaction_date": "2026-12-21",
+    "disclosure_date": "2026-12-28",
+    "buy_price_usd": 376.13,
+    "shares": 0.1408688485364103,
+    "cost_eur": 50.0,
+    "cost_usd": 52.98500000000001
   }
 ]
